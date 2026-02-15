@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Contact - David's Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    .active { background-color: #4a148c !important; }
+    #successMsg { display:none; color:#4CAF50; font-weight:bold; margin-top:16px; }
+  </style>
+</head>
+<body>
+
+<div class="w3-bar w3-theme w3-card" style="position: relative; z-index: 10;">
+  <a href="index.html" class="w3-bar-item w3-button">Home</a>
+  
+  <a href="about.html" class="w3-bar-item w3-button">About</a>
+  
+  <a href="contact.html" class="w3-bar-item w3-button w3-right">Contact</a>
+</div>
+
+<div class="container">
+  <section>
+    <h1 class="w3-text-theme">Get in Touch</h1>
+    <p>Feel free to reach out for internships, collaborations, or just to say hi!</p>
+
+    <form id="contactForm" class="w3-card w3-padding">
+      <p><input class="w3-input w3-border" type="text" placeholder="Name" required></p>
+      <p><input class="w3-input w3-border" type="email" placeholder="Email" required></p>
+      <p><textarea class="w3-input w3-border" placeholder="Your message" rows="5" required></textarea></p>
+      <button type="submit" class="w3-button w3-theme w3-round">Send Message</button>
+      <p id="successMsg">Thank you! Your message has been received.</p>
+    </form>
+  </section>
+</div>
+
+<script>
+  document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    document.getElementById("successMsg").style.display = "block";
+    // Optional: this.reset(); // to clear form
+  });
+</script>
+
+</body>
+</html>
